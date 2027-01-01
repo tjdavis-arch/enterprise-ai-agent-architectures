@@ -1,0 +1,21 @@
+{
+  "id": "01",
+  "slug": "procurement-invoice-triage",
+  "title": "Multi-Agent Procurement & Invoice Exception Triage",
+  "platform": "Microsoft Copilot Studio",
+  "secondary_stack": ["Power Automate", "Dataverse", "Azure DevOps"],
+  "pattern": "Supervisor + 3 Specialist Sub-Agents",
+  "risk_tier": "Medium",
+  "metrics": {
+    "baseline_unit_cost_usd": 18.60,
+    "actual_blended_unit_cost_usd": 1.42,
+    "automation_rate_pct": 72,
+    "hitl_override_rate_pct": 14,
+    "payback_months": 1.9
+  },
+  "artifacts": {
+    "dossier_path": "builds/01-procurement-invoice-triage/docs",
+    "diagram_url": "diagrams/architecture.png",
+    "video_walkthrough_url": ""
+  }
+}
