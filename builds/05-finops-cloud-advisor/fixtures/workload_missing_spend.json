@@ -1,0 +1,7 @@
+{
+  "workload_name": "internal-portal-api",
+  "monthly_requests": 250000,
+  "avg_payload_kb": 18,
+  "sla_target": "99.9%",
+  "max_acceptable_risk": "medium"
+}

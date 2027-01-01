@@ -1,0 +1,21 @@
+{
+  "id": "05",
+  "slug": "finops-cloud-advisor",
+  "title": "FinOps & Cloud Architecture Advisor Agent",
+  "platform": "Vendor-Neutral / Local Python + Fixtures",
+  "secondary_stack": ["JSON Fixtures", "Deterministic Guardrails", "GitHub Actions (Planned)"],
+  "pattern": "Deterministic Calculator + Policy Gate + Abstention Rules",
+  "risk_tier": "Low",
+  "metrics": {
+    "baseline_unit_cost_usd": 1450.0,
+    "actual_blended_unit_cost_usd": 1015.0,
+    "automation_rate_pct": 80,
+    "hitl_override_rate_pct": 20,
+    "payback_months": 0.5
+  },
+  "artifacts": {
+    "dossier_path": "builds/05-finops-cloud-advisor/docs",
+    "diagram_url": "",
+    "video_walkthrough_url": ""
+  }
+}
