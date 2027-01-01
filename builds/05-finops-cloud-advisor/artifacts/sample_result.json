@@ -1,0 +1,9 @@
+﻿{
+  "status": "RECOMMENDATION_READY",
+  "workload": "internal-portal-api",
+  "requests": 250000,
+  "current_spend_usd": 1450,
+  "projected_spend_usd": 1015.0,
+  "estimated_monthly_savings_usd": 435.0,
+  "guardrail_flag": "OK_FOR_STAGING_TEST"
+}
